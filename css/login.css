@@ -1,0 +1,116 @@
+/* ============================================
+   LOGIN.CSS - Halaman Login
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F4F0EC;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ===== KOTAK LOGIN ===== */
+.container {
+    width: 400px;
+    padding: 45px 40px;
+    background-color: white;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.container h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+/* ===== INPUT ===== */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 7px 0;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background-color: #F4F0EC;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #1a1a1a;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #1a1a1a;
+}
+
+/* ===== TOMBOL SUBMIT ===== */
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #1a1a1a;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+    background-color: #E10000;
+}
+
+/* ===== LINK DAFTAR ===== */
+.register {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #888;
+}
+
+.register a {
+    color: #E10000;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ===== PESAN ALERT ===== */
+.alert {
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    font-size: 13px;
+    text-align: left;
+    background-color: #fff0f0;
+    color: #E10000;
+    border: 1px solid #ffcdd2;
+}
+
+.alert-success {
+    background-color: #f0fff4;
+    color: #276749;
+    border: 1px solid #c3e6cb;
+}

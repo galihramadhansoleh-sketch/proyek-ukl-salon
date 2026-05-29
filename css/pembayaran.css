@@ -1,0 +1,111 @@
+/* ============================================
+   PEMBAYARAN.CSS - Halaman Pembayaran (Users)
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F4F0EC;
+    color: #1a1a1a;
+    overflow-x: hidden;
+}
+
+/* ===== WRAPPER ===== */
+.page-wrapper {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 40px 25px 60px;
+}
+
+/* ===== JUDUL ===== */
+.page-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 6px;
+}
+
+.page-title span {
+    color: #E10000;
+}
+
+.page-subtitle {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 28px;
+}
+
+/* ===== FORM CARD ===== */
+.form-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 30px 35px;
+    border: 1px solid #ddd;
+}
+
+.form-card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+/* ===== FORM GROUP ===== */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 7px;
+}
+
+.form-group select {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background-color: #F4F0EC;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #1a1a1a;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-group select:focus {
+    border-color: #1a1a1a;
+}
+
+/* ===== TOMBOL BAYAR ===== */
+.btn-submit {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: none;
+    background-color: #1a1a1a;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #E10000;
+}

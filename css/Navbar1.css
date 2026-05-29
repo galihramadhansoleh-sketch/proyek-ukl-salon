@@ -1,0 +1,66 @@
+/* ============================================
+   INDEX.CSS - Halaman Utama (Landing Page)
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F4F0EC;
+    color: #1a1a1a;
+}
+
+/* ============================================
+   NAVBAR
+   ============================================ */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #F4F0EC;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+}
+
+.logo small {
+    font-size: 11px;
+    color: #1a1a1a;
+    display: block;
+}
+
+.red{
+    color: #E10000;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav ul li a:hover {
+    color: #E10000;
+}

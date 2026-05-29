@@ -1,0 +1,93 @@
+/* ============================================
+   NAVBAR.CSS - Navbar halaman Users
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F4F0EC;
+    color: #1a1a1a;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #F4F0EC;
+    border-bottom: 1px solid #ddd;
+}
+
+.navbar .logo h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+}
+
+/* Span warna di logo */
+.iki1 {
+    color: #E10000;
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+.iki {
+    color: #E10000;
+}
+
+.navbar .logo small {
+    font-size: 11px;
+    color: #888;
+    display: block;
+}
+
+/* ===== MENU ===== */
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.menu a:hover {
+    color: #E10000;
+}
+
+/* ===== TOMBOL AUTH ===== */
+.auth {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.logout {
+    padding: 8px 20px;
+    border: 2px solid #E10000;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #E10000;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.2s, color 0.2s;
+}
+
+.logout:hover {
+    background-color: #E10000;
+    color: white;
+}

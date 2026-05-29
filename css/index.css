@@ -1,0 +1,456 @@
+/* ============================================
+   INDEX.CSS - Halaman Utama (Landing Page)
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F4F0EC;
+    color: #1a1a1a;
+    overflow-x: hidden;
+}
+
+/* ============================================
+   NAVBAR
+   ============================================ */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #F4F0EC;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+}
+
+.logo small {
+    font-size: 11px;
+    color: #1a1a1a;
+    display: block;
+}
+
+.red{
+    color: #E10000;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav ul li a:hover {
+    color: #E10000;
+}
+
+/* ============================================
+   HERO
+   ============================================ */
+.hero {
+    text-align: center;
+    padding: 80px 20px 60px;
+}
+
+.hero h1 {
+    font-size: 100px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 25px;
+    color: #1a1a1a;
+}
+
+.red  { color: #E10000; }
+.blue { color: #E10000; }
+
+.btn {
+    display: inline-block;
+    padding: 12px 36px;
+    border: 2px solid #E10000;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #E10000;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: transparent;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn:hover {
+    background-color: #E10000;
+    color: #F4F0EC;
+}
+
+.hero-img {
+    max-width: 800px;
+    width: 100%;
+    height: auto;
+    margin-top: 40px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ============================================
+   ABOUT
+   ============================================ */
+.about {
+    background-color: #2d2d2d;
+    color: white;
+    padding: 60px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.about .text {
+    width: 35%;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #ccc;
+}
+
+.text1 {
+    width: 35%;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #ccc;
+}
+
+.card {
+    background-color: #444;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.card-label {
+    display: block;
+    font-size: 11px;
+    color: #aaa;
+    margin-bottom: 8px;
+}
+
+.card img {
+    width: 180px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.card h2 {
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: white;
+    margin-bottom: 4px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #ccc;
+}
+
+/* ============================================
+   OUR PLACE
+   ============================================ */
+.place-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 60px 50px;
+    background-color: #F4F0EC;
+    border-top: 1px solid #e0dbd5;
+}
+
+.place-info {
+    flex: 1;
+}
+
+.place-label {
+    font-size: 14px;
+    color: #1a1a1a;
+    margin-bottom: 2px;
+}
+
+.place-title {
+    font-size: 32px;
+    font-weight: 800;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+}
+
+.place-salon-name {
+    font-size: 12px;
+    font-weight: 600;
+    color: #1a1a1a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+.place-location {
+    font-size: 40px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+
+.place-address {
+    font-size: 16px;
+    color: #1a1a1a;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.place-sublabel {
+    font-size: 12px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 12px;
+}
+
+.place-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn-red {
+    display: inline-block;
+    padding: 10px 35px;
+    background-color: #E10000;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    border: 1px solid #E10000;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.btn-red:hover {
+    background-color: white;
+    border-color: #E10000;
+    color: #E10000;
+}
+
+.btn-outline {
+    display: inline-block;
+    padding: 10px 35px;
+    background-color: transparent;
+    color: #E10000;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    border: 1px solid #E10000;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn-outline:hover {
+    background-color: #E10000;
+    color: #F4F0EC;
+}
+
+.place-images {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.place-img-box {
+    background-color: #e0dbd5;
+    border-radius: 8px;
+    height: 500px;
+    width: 600px;
+    overflow: hidden;
+}
+
+.place-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ============================================
+   GALLERY PREVIEW
+   ============================================ */
+.gallery-section {
+    padding: 60px 50px;
+    background-color: #F4F0EC;
+}
+
+.section-header {
+    margin-bottom: 100px;
+    margin-left: 65px;
+    margin-top: 40px;
+}
+
+.section-header h2 {
+    font-size: 60px;
+    font-weight: 450;
+    line-height: 1.3;
+    letter-spacing: -2px;
+    color: #1a1a1a;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #e0dbd5;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-info {
+    padding: 12px 15px;
+}
+
+.gallery-info h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 4px;
+}
+
+.gallery-info p {
+    font-size: 12px;
+    color: #888;
+}
+
+/* ============================================
+   BARBER / KARYAWAN
+   ============================================ */
+.barber-section {
+    padding: 50px 50px 65px;
+    background-color: #F4F0EC;
+}
+
+.section-header1{
+    margin-bottom: 80px;
+    margin-left: 65px;
+    margin-top: 40px;
+}
+
+.section-header1 h2 {
+    font-size: 55px;
+    font-weight: 500;
+    line-height: 1.3;
+    color: #1a1a1a;
+}
+.barber-grid {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    justify-content: center;
+}
+
+.barber-card {
+    background-color: white;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    width: calc(33.333% - 13px);
+    border: 1px solid #e0dbd5;
+}
+
+.barber-avatar {
+    width: 100%;
+    height: 350px;
+    background-color: #f5f1ed;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+}
+
+.barber-card h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 4px;
+}
+
+.barber-card p {
+    font-size: 12px;
+    color: #888;
+}
+
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 40px 50px 20px;
+}
+
+.footer-content {
+    margin-bottom: 30px;
+}
+
+.footer-content h2 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 6px;
+}
+
+.footer-content p {
+    font-size: 13px;
+    color: #888;
+}
+
+.footer-copy {
+    border-top: 1px solid #333;
+    padding-top: 16px;
+    text-align: center;
+}
+
+.footer-copy p {
+    font-size: 12px;
+    color: #666;
+}

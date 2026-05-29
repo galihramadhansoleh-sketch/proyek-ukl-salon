@@ -1,0 +1,252 @@
+/* ============================================
+   NOTA.CSS - Halaman Nota Pembayaran User
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F4F0EC;
+    color: #1a1a1a;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ===== WRAPPER ===== */
+.nota-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px 60px;
+}
+
+/* ===== NOTA CARD ===== */
+.nota-card {
+    background: #fff;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 500px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.10);
+}
+
+/* ===== HEADER ===== */
+.nota-header {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    padding: 28px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nota-brand h2 {
+    font-size: 20px;
+    font-weight: 800;
+    color: white;
+    letter-spacing: 2px;
+}
+
+.nota-brand p {
+    font-size: 11px;
+    color: #aaa;
+    margin-top: 2px;
+    letter-spacing: 1px;
+}
+
+/* ===== BADGE STATUS ===== */
+.nota-badge {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.badge-lunas    { background-color: #d4edda; color: #155724; }
+.badge-menunggu { background-color: #fff3cd; color: #856404; }
+.badge-pending  { background-color: #f8d7da; color: #721c24; }
+
+/* ===== DIVIDER ===== */
+.nota-divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 14px 30px;
+    background-color: #f8f5f2;
+    border-bottom: 1px dashed #ddd;
+}
+
+.nota-divider span {
+    font-size: 11px;
+    font-weight: 700;
+    color: #888;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    width: 100%;
+}
+
+.nota-divider-thin {
+    height: 1px;
+    background: repeating-linear-gradient(
+        90deg,
+        #ddd 0,
+        #ddd 8px,
+        transparent 8px,
+        transparent 16px
+    );
+    margin: 0 30px;
+}
+
+/* ===== SECTION DETAIL ===== */
+.nota-section {
+    padding: 20px 30px;
+}
+
+.nota-section-title {
+    font-size: 10px;
+    font-weight: 700;
+    color: #E10000;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.nota-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 8px 0;
+    border-bottom: 1px solid #f5f1ed;
+    gap: 12px;
+}
+
+.nota-row:last-child {
+    border-bottom: none;
+}
+
+.nota-label {
+    font-size: 12px;
+    color: #888;
+    font-weight: 500;
+    flex-shrink: 0;
+}
+
+.nota-value {
+    font-size: 13px;
+    color: #1a1a1a;
+    font-weight: 600;
+    text-align: right;
+}
+
+/* ===== TOTAL ===== */
+.nota-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    padding: 20px 30px;
+}
+
+.nota-total span {
+    font-size: 13px;
+    color: #aaa;
+    font-weight: 600;
+}
+
+.nota-total-value {
+    font-size: 22px;
+    color: white;
+    font-weight: 800;
+}
+
+/* ===== FOOTER NOTA ===== */
+.nota-footer {
+    padding: 20px 30px;
+    text-align: center;
+    background-color: #f8f5f2;
+    border-top: 1px solid #eee;
+}
+
+.nota-footer p {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+.nota-footer-small {
+    font-size: 10px;
+    color: #aaa;
+}
+
+/* ===== TOMBOL AKSI ===== */
+.nota-actions {
+    display: flex;
+    gap: 12px;
+    padding: 20px 30px;
+    border-top: 1px solid #eee;
+}
+
+.btn-back {
+    flex: 1;
+    display: block;
+    padding: 12px;
+    border-radius: 10px;
+    background-color: #f5f1ed;
+    color: #1a1a1a;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    transition: background 0.2s;
+}
+
+.btn-back:hover {
+    background-color: #e8e4e0;
+}
+
+.btn-print {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    background-color: #1a1a1a;
+    color: white;
+    border: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-print:hover {
+    background-color: #E10000;
+}
+
+/* ===== PRINT ===== */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+    .navbar {
+        display: none;
+    }
+    .nota-wrapper {
+        padding: 0;
+    }
+    .nota-card {
+        box-shadow: none;
+        border-radius: 0;
+        max-width: 100%;
+    }
+    .nota-actions {
+        display: none;
+    }
+}
